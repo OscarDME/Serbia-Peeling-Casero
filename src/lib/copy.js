@@ -1,328 +1,354 @@
 // src/lib/copy.js
-// TODO el contenido visible de la landing vive aquí. Los componentes solo leen.
-// Idioma: Português brasileiro (pt-BR).
+// Sav tekstualni sadržaj landing stranice je ovde. Komponente ga samo čitaju.
+// Jezik: Srpski (sr-RS-Latn) - Transkreacija u stilu direktnog marketinga.
 
 export const copy = {
+  // Dodati tekstovi iz zadatka (reklame i dodatne ponude/upsells)
+  campaign: {
+    adText: {
+      headline: "Razotkrijte tajnu 🔓",
+      body: "💫 Kućni piling sa profesionalnim rezultatima!\nDa li znate za onaj blistavi sjaj i kožu meku kao svila koja izgleda kao da ste upravo izašli iz estetske klinike? 😍 Možete to postići kod kuće, a da pritom potrošite prave sitnice po nanošenju!\nOvaj kućni piling:\n✨ Skuplja proširene pore\n✨ Kontroliše mašćenje lica\n✨ Uklanja pigmentne fleke\n✨ Stimuliše proizvodnju kolagena\n✨ Čini vašu kožu blistavom, sjajnom i podmlađenom\n👉 Kliknite na „Saznaj više“ ispod i otkrijte kako da vaša koža bude besprekorna, bez bacanja gomile novca."
+    },
+    upsells: [
+      {
+        title: "👁️ Gumica za podočnjake: Tajni trik za kese i bore",
+        description: "Odličan izbor! Sada imate piling za obnovu lica, ali... koža oko očiju je previše tanka i osetljiva za njega. Savršena koža lica vam neće značiti mnogo ako vam podočnjaci dodaju 10 godina. Dodajte ovaj tajni priručnik sa 15 mikro-recepata sa lifting efektom, koji smanjuju kesice, brišu tamne kolutove i peglaju bore smejalice za samo 5 minuta. Podmladite svoj pogled istog trena, bez ikakvih injekcija!"
+      },
+      {
+        title: "💆‍♀️ Efekat „Lifting“: 5-minutna masaža za zatezanje",
+        description: "Vaša koža će imati onaj neverovatan sjaj kao posle klinike, ali... piling poboljšava samo teksturu, ne zateže opuštene mišiće i ne uklanja podbradak. Ne dozvolite da vam gravitacija uništi izgled. Dodajte ovaj vizuelni vodič sa tajnim azijskim tehnikama limfne drenaže i masaže lica, koji zatežu muskulaturu i oblikuju konture vilice. Postignite vizuelni efekat fejsliftinga, a da niste ni kročili u operacionu salu!"
+      },
+      {
+        title: "💧 Prirodni „Botoks“: Serum za popunjavanje dubokih bora",
+        description: "Već imate formulu za skupljanje pora i brisanje površinskih fleka, ali... šta radimo sa onim dubokim mimičkim borama na čelu i oko usana? Piling obnavlja, ali ne popunjava. Dodajte ovaj tajni recept za ultra-koncentrovan domaći serum koji imitira efekat filera hijaluronske kiseline. Popunite bore iznutra ka spolja i zaključajte hidrataciju u svojoj novoj koži!"
+      },
+      {
+        title: "✋ Vremenska mašina: Tajni protokol za vrat i ruke",
+        description: "Piling će preporoditi vaše lice, ali... 95% žena pravi jednu fatalnu grešku: zaboravljaju na vrat i ruke – dve zone koje u sekundi odaju vaše prave godine. Ne dozvolite sebi da imate lice tridesetogodišnjakinje i ruke pedesetogodišnjakinje. Dodajte ovu specijalno razvijenu formulu koja popunjava, zateže i briše pigmentaciju sa fine kože dekoltea i ruku. Podmladite svoj celokupan izgled!"
+      }
+    ]
+  },
+
   hero: {
-    banner: "EXCLUSIVO PARA MULHERES QUE QUEREM REATIVAR O COLÁGENO DA PELE",
-    timerLabels: { days: "Dias", hours: "Horas", minutes: "Minutos", seconds: "Segundos" },
-    timerNote: "Oferta termina em",
-    eyebrow: "PEELING CASEIRO ANTI-IDADE",
+    banner: "EKSKLUZIVNO ZA ŽENE KOJE ŽELE DA OBNOVE KOLAGEN U SVOJOJ KOŽI",
+    timerLabels: { days: "Dana", hours: "Sati", minutes: "Minuta", seconds: "Sekundi" },
+    timerNote: "Ponuda ističe za",
+    eyebrow: "KUĆNI ANTI-AGE PILING",
     headline: {
-      line1: "Peeling caseiro com",
-      highlight: "resultado profissional",
-      line2: "sem sair de casa.",
+      line1: "Kućni piling sa",
+      highlight: "profesionalnim rezultatima",
+      line2: "bez izlaska iz kuće.",
     },
     subheadline:
-      "Economize tempo e dinheiro com uma receita testada e segura. Pele renovada, firme e iluminada em até 28 dias — desde a primeira aplicação.",
+      "Uštedite vreme i novac uz proveren i potpuno bezbedan recept. Obnovljena, zategnuta i blistava koža za 28 dana — već od prvog nanošenja.",
     bullets: [
-      "Aplicação simples em menos de 20 minutos",
-      "Ingredientes acessíveis e seguros",
-      "Resultados visíveis já na primeira semana",
+      "Nanosi se lako, za manje od 20 minuta",
+      "Koristi dostupne i potpuno bezbedne sastojke",
+      "Garantuje vidljive rezultate već u prvoj nedelji",
     ],
-    cta: "SIM, QUERO REATIVAR MEU COLÁGENO",
-    secondaryNote: "Garantia incondicional de 7 dias",
-    imageAlt: "Mockup do curso Peeling Caseiro Anti-Idade",
+    cta: "DA, ŽELIM DA OBNOVIM SVOJ KOLAGEN",
+    secondaryNote: "Bezuslovna garancija od 14 dana",
+    imageAlt: "Prikaz kursa Kućni Anti-age Piling",
   },
 
   story: {
-    eyebrow: "O QUE NÃO TE CONTAM",
-    headline: "As dermatologistas não querem que você descubra isso.",
+    eyebrow: "ONO ŠTO KRIJU OD VAS",
+    headline: "Dermatolozi ne žele da saznate ovu tajnu.",
     paragraphs: [
-      "O ativo que clínicas de estética cobram caro para aplicar é o mesmo princípio que você pode preparar em casa, em poucos minutos, gastando uma fração do valor.",
-      "Pertence à família do ácido salicílico — comprovadamente eficaz na renovação celular, estímulo ao colágeno e atenuação de rugas, manchas e flacidez.",
-      "Por isso essa fórmula não circula em vídeos do YouTube nem em redes sociais. O mercado prefere que você continue pagando consultas caras todo mês.",
+      "Aktivni sastojak za koji vam estetske klinike uzimaju na hiljade dinara je isti onaj koji možete pripremiti kod kuće za nekoliko minuta, trošeći prave sitnice.",
+      "Ona pripada porodici salicilne kiseline — koja je dokazano efikasna za obnavljanje ćelija, stimulaciju kolagena i brisanje bora, pigmentnih fleka i opuštene kože.",
+      "Eto zašto ovaj recept nećete naći na YouTube-u ili društvenim mrežama. Industriji više odgovara da nastavite da plaćate preskupe tretmane svakog meseca."
     ],
     highlights: [
-      { value: "R$ 15", label: "por aplicação em casa" },
-      { value: "28 dias", label: "para ver a transformação completa" },
-      { value: "1ª sessão", label: "para sentir a pele mais lisa" },
+      { value: "Ispod 100 din", label: "po tretmanu kod kuće" },
+      { value: "28 dana", label: "za potpunu transformaciju" },
+      { value: "1. tretman", label: "da biste osetili drastično glatkiju kožu" },
     ],
-    cta: "QUERO O MEU PEELING AGORA",
-    industryImageAlt: "O segredo da indústria farmacêutica revelado",
-    scienceImageAlt: "Comprovação científica do peeling com ácido salicílico",
+    cta: "ŽELIM SVOJ PILING SADA",
+    industryImageAlt: "Tajna kozmetičke industrije je otkrivena",
+    scienceImageAlt: "Naučno dokazano dejstvo pilinga sa salicilnom kiselinom",
   },
 
   benefits: {
-    eyebrow: "O QUE SUA PELE VAI SENTIR",
-    headline: "Resultados que aparecem no espelho.",
+    eyebrow: "KAKO ĆE VAŠA KOŽA REAGOVATI",
+    headline: "Rezultati koje odmah vidite u ogledalu.",
     subheadline:
-      "Uma rotina simples, pensada para mulheres que querem aparência saudável sem depender de procedimentos caros.",
+      "Jednostavna rutina osmišljena za žene koje žele zdrav i lep izgled, a da ne zavise od skupih procedura.",
     items: [
       {
-        title: "Rugas e linhas mais suaves",
-        desc: "Estímulo natural ao colágeno para amenizar marcas finas e profundas.",
+        title: "Pegla fine i duboke bore",
+        desc: "Stimuliše prirodnu proizvodnju kolagena kako bi se popunile nepravilnosti iznutra.",
       },
       {
-        title: "Pele mais firme e radiante",
-        desc: "Aspecto rejuvenescido com brilho saudável e textura aveludada.",
+        title: "Zateže kožu i vraća joj sjaj",
+        desc: "Podmlađuje celokupan izraz lica, ostavljajući kožu baršunasto mekom i blistavom.",
       },
       {
-        title: "Manchas mais claras",
-        desc: "Renovação celular que ajuda a uniformizar o tom da pele.",
+        title: "Izbeljuje pigmentne fleke",
+        desc: "Ubrzava obnavljanje ćelija kako bi se ujednačio ten na vašem licu.",
       },
       {
-        title: "Poros visivelmente reduzidos",
-        desc: "Pele mais lisa ao toque, com aparência refinada.",
+        title: "Vidljivo skuplja proširene pore",
+        desc: "Čini kožu savršeno glatkom na dodir, sa prefinjenom i čistom teksturom.",
       },
     ],
   },
 
   features: {
-    eyebrow: "O QUE VOCÊ VAI APRENDER",
-    headline: "6 módulos para transformar sua pele em 28 dias.",
-    subheadline: "Conteúdo direto ao ponto, sem enrolação. Você assiste, aplica e vê resultado.",
+    eyebrow: "ŠTA ĆETE NAUČITI",
+    headline: "6 modula koji će preporoditi vašu kožu za 28 dana.",
+    subheadline: "Konkretne i praktične informacije, bez prazne priče. Gledate, primenjujete i vidite rezultate.",
     items: [
       {
         n: "01",
-        title: "O Segredo das Pessoas que Não Envelhecem",
-        desc: "A mentalidade, os hábitos e a rotina das mulheres que envelhecem com qualidade.",
+        title: "Tajna žena koje ne stare",
+        desc: "Način razmišljanja, navike i rutina žena koje stare lepo i sa stilom.",
       },
       {
         n: "02",
-        title: "Peeling Profissional e Barato",
-        desc: "A fórmula secreta com 3 ingredientes acessíveis: aspirina, vinagre e óleo.",
+        title: "Profesionalni piling za sitne pare",
+        desc: "Tajna formula sa 3 svima dostupna sastojka: aspirin, sirće i prirodno ulje.",
       },
       {
         n: "03",
-        title: "Shot Anti-Idade para Estimular Colágeno",
-        desc: "Receita detox para apoiar o estímulo natural do colágeno por dentro.",
+        title: "Anti-age šot za udarnu dozu kolagena",
+        desc: "Detoks recept koji podstiče proizvodnju kolagena iznutra ka spolja.",
       },
       {
         n: "04",
-        title: "Protocolo Sangue de Dragão",
-        desc: "Como usar o ativo amazônico para acelerar a recuperação pós-peeling.",
+        title: "Protokol „Zmajeva krv“",
+        desc: "Kako da koristite ovu moćnu smolu za brzi oporavak kože nakon pilinga.",
       },
       {
         n: "05",
-        title: "Técnicas de Aplicação Profissional",
-        desc: "Passo a passo de como preparar e aplicar o peeling com gaze esterilizada.",
+        title: "Profesionalne tehnike nanošenja",
+        desc: "Korak po korak: kako da pripremite i nanesete piling sterilnom gazom.",
       },
       {
         n: "06",
-        title: "Resultados Visíveis e Segurança",
-        desc: "Cronograma de aplicação: pele mais lisa em 7 dias, transformação em 28.",
+        title: "Vidljivi rezultati i bezbednost",
+        desc: "Raspored nanošenja: glatkija koža za 7 dana, potpuna transformacija za 28.",
       },
     ],
   },
 
   targetAudience: {
-    eyebrow: "ESSE CURSO É PRA VOCÊ SE…",
-    headline: "Você se reconhece em alguma destas situações?",
+    eyebrow: "OVAJ KURS JE ZA VAS AKO...",
+    headline: "Prepoznajete li se u nekoj od ovih situacija?",
     items: [
       {
-        title: "Sua pele está opaca, áspera e sem brilho",
-        desc: "Mesmo com cremes caros, a pele continua sem vida e cansada.",
-        imageAlt: "Mulher com pele opaca e sem viço",
+        title: "Koža vam je umorna, gruba i bez sjaja",
+        desc: "Čak i uz skupe kreme, vaše lice i dalje izgleda iscrpljeno i beživotno.",
+        imageAlt: "Žena sa umornom i beživotnom kožom",
       },
       {
-        title: "As rugas estão ficando mais profundas",
-        desc: "As marcas de expressão começaram a se acentuar e te incomodam.",
-        imageAlt: "Pele com rugas profundas",
+        title: "Bore postaju sve dublje",
+        desc: "Mimičke linije su počele da se urezuju i zbog toga se osećate nesigurno.",
+        imageAlt: "Koža sa dubokim borama",
       },
       {
-        title: "Depois dos 35 a pele começou a cair",
-        desc: "A firmeza foi embora e a flacidez começou a aparecer.",
-        imageAlt: "Pele com flacidez",
+        title: "Posle 35. godine konture su se opustile",
+        desc: "Zategnutost je nestala i gravitacija je počela da uzima svoj danak.",
+        imageAlt: "Opuštena koža lica",
       },
       {
-        title: "Os cosméticos caros não estão funcionando",
-        desc: "Você já gastou centenas em produtos que prometem e não entregam.",
-        imageAlt: "Produtos cosméticos que não funcionam",
+        title: "Skupa kozmetika prosto ne deluje",
+        desc: "Već ste bacili brdo novca na proizvode koji obećavaju čuda, a ne rade ništa.",
+        imageAlt: "Skupi, ali neefikasni kozmetički proizvodi",
       },
     ],
   },
 
   howItWorks: {
-    eyebrow: "PASSO A PASSO",
-    headline: "Aplicação simples, segura e em casa.",
+    eyebrow: "KORAK PO KORAK",
+    headline: "Lako i bezbedno nanošenje u udobnosti vašeg doma.",
     subheadline:
-      "Você precisa apenas de 20 minutos e três ingredientes que cabem na sua bolsa.",
+      "Potrebno vam je samo 20 minuta i tri sastojka koje verovatno već imate u kuhinjskom ormariću.",
     steps: [
       {
         n: "01",
-        title: "Prepare a fórmula",
-        desc: "Misture os ingredientes nas proporções ensinadas no vídeo. Tudo é caseiro e acessível.",
+        title: "Pripremite formulu",
+        desc: "Pomešajte sastojke u tačnim proporcijama prikazanim u videu. Sve je domaće i lako dostupno.",
       },
       {
         n: "02",
-        title: "Aplique com a gaze esterilizada",
-        desc: "Movimentos suaves no rosto seguindo a técnica profissional. Sem dor, sem queimação.",
+        title: "Nanesite sterilnom gazom",
+        desc: "Koristite nežne pokrete po licu, prateći profesionalnu tehniku. Bez bola, bez pečenja.",
       },
       {
         n: "03",
-        title: "Resultado em dias",
-        desc: "Pele mais lisa em 7 dias. Em 28 dias, a transformação completa: viço, firmeza e luminosidade.",
+        title: "Uživajte u rezultatima",
+        desc: "Glatkija koža za samo 7 dana. A nakon 28 dana – potpuna transformacija: svežina, zategnutost i sjaj.",
       },
     ],
-    leftImageAlt: "Mulher aplicando o peeling caseiro com gaze",
-    rightImageAlt: "Resultado antes e depois do peeling caseiro",
+    leftImageAlt: "Žena nanosi kućni piling gazom",
+    rightImageAlt: "Rezultat pre i posle kućnog pilinga",
   },
 
   carouselSection: {
-    eyebrow: "RESULTADOS REAIS",
-    headline: "Mulheres reais. Transformações reais.",
-    subheadline: "Veja o antes e depois de quem aplicou o protocolo em casa.",
-    cta: "QUERO ESSES RESULTADOS",
+    eyebrow: "STVARNI REZULTATI",
+    headline: "Prave žene. Prave transformacije.",
+    subheadline: "Pogledajte slike pre i posle žena koje su kod kuće primenile ovaj protokol.",
+    cta: "ŽELIM OVAKVE REZULTATE",
   },
 
   bonuses: {
-    badge: "TUDO INCLUSO",
-    headline: "O que você recebe ao garantir hoje",
-    subheadline: "Acesso vitalício ao curso completo + bônus exclusivos.",
+    badge: "SVE UKLJUČENO",
+    headline: "Šta dobijate ako poručite danas",
+    subheadline: "Doživotni pristup celom kursu + ekskluzivni bonusi.",
     items: [
       {
-        title: "Acesso à plataforma ES Vídeos",
-        desc: "A maior plataforma de estética e saúde do Brasil — incluído na compra.",
+        title: "Pristup platformi ES Video",
+        desc: "Najveća platforma za zdravlje i estetiku – uključena u cenu.",
       },
       {
-        title: "Vídeo da Receita Secreta do Peeling",
-        desc: "A fórmula completa, com proporções exatas e demonstração prática.",
+        title: "Video sa tajnim receptom za piling",
+        desc: "Kompletna formula sa tačnim proporcijama i praktičnom demonstracijom.",
       },
       {
-        title: "Shot Anti-Idade para Colágeno",
-        desc: "Receita do drinque detox que potencializa o resultado por dentro.",
+        title: "Anti-age šot za kolagen",
+        desc: "Recept za detoks napitak koji pojačava efekat od iznutra ka spolja.",
       },
       {
-        title: "Protocolo Sangue de Dragão",
-        desc: "Vídeo passo a passo de recuperação pós-peeling com o ativo amazônico.",
+        title: "Protokol „Zmajeva krv“",
+        desc: "Video korak po korak za oporavak kože nakon pilinga uz ovu moćnu smolu.",
       },
       {
-        title: "Guia Passo a Passo em PDF",
-        desc: "Material em PDF para imprimir e seguir cada aplicação com segurança.",
+        title: "Vodič korak po korak (PDF)",
+        desc: "Praktičan PDF materijal za štampanje, da biste bezbedno ispratili svako nanošenje.",
       },
     ],
   },
 
   testimonials: {
-    eyebrow: "DEPOIMENTOS",
-    headline: "Você não precisa acreditar em mim. Acredite nessas mulheres.",
+    eyebrow: "ISKUSTVA",
+    headline: "Ne morate da verujete meni. Verujte ovim ženama.",
     items: [
       {
-        name: "Mariana",
-        role: "São Paulo, SP",
+        name: "Marija",
+        role: "Beograd",
         quote:
-          "Eu tinha medo de mexer na pele em casa. Segui o passo a passo e a diferença na primeira semana já era visível. Hoje sou outra pessoa no espelho.",
+          "Plašila sam se da sama tretiram lice kod kuće. Ali pratila sam korake i razlika se videla već u prvoj nedelji. Danas sam potpuno nova osoba kada se pogledam u ogledalo.",
       },
       {
-        name: "Cláudia",
-        role: "Belo Horizonte, MG",
+        name: "Jelena",
+        role: "Novi Sad",
         quote:
-          "Gastava fortuna em clínica e não conseguia manter. Em casa eu aplico tranquila, sem dor e o custo é ridículo perto do resultado.",
+          "Bacala sam ludački novac na klinike i nisam mogla to sebi stalno da priuštim. Kod kuće ovo radim opušteno, bez ikakvog bola, a cena je bukvalno smešna s obzirom na rezultate.",
       },
       {
-        name: "Renata",
-        role: "Curitiba, PR",
+        name: "Jovana",
+        role: "Niš",
         quote:
-          "Minhas amigas perguntaram o que eu estava fazendo. As manchinhas clarearam e a textura ficou lisinha. Recomendo sem pensar.",
+          "Drugarice me stalno pitaju šta sam radila sa licem. Flekice su izbledele, a koža mi je postala glatka kao svila. Preporučujem od srca.",
       },
     ],
-    socialBadge: "REAIS DAS REDES SOCIAIS",
-    socialHeadline: "Depoimentos reais das alunas",
-    socialAlt: "Depoimentos de alunas no Instagram",
+    socialBadge: "REALNA ISKUSTVA SA MREŽA",
+    socialHeadline: "Pravi komentari naših polaznica",
+    socialAlt: "Iskustva polaznica na Instagramu",
   },
 
   finalCta: {
-    badge: "OFERTA POR TEMPO LIMITADO",
-    headline: "Comece hoje. Garantia de 7 dias.",
+    badge: "PONUDA JE VREMENSKI OGRANIČENA",
+    headline: "Započnite već danas. Garancija 14 dana.",
     guaranteeText:
-      "Se em 7 dias você não amar os resultados, devolvemos 100% do seu dinheiro. Sem perguntas, sem burocracia. O risco é todo meu.",
-    bundleHeadline: "O que você leva ao clicar agora",
+      "Ako se u roku od 14 dana ne zaljubite u rezultate, vratićemo vam 100% uplaćenog iznosa. Bez suvišnih pitanja, bez birokratije. Kompletan rizik preuzimam ja.",
+    bundleHeadline: "Šta sve dobijate kada kliknete sada",
     bundleList: [
-      "Curso completo do Peeling Anti-Idade",
-      "Shot Anti-Idade para Colágeno",
-      "Protocolo Sangue de Dragão",
-      "Guia passo a passo em PDF",
-      "Acesso vitalício à plataforma ES Vídeos",
+      "Kompletan kurs Kućni Anti-age Piling",
+      "Anti-age šot za udarnu dozu kolagena",
+      "Protokol za oporavak kože „Zmajeva krv“",
+      "Vodič korak po korak u PDF formatu",
+      "Doživotni pristup platformi ES Video",
     ],
-    regularPriceLabel: "De",
-    regularPrice: "R$ 97,90",
-    offerLabel: "Por apenas",
-    offerPrice: "R$ 47,00",
-    installments: "ou em até 12x no cartão",
-    economy: "Economia de 49%",
-    urgencyText: "Oferta válida apenas hoje",
-    button: "QUERO REATIVAR MEU COLÁGENO AGORA",
-    secureNote: "Compra 100% segura · Pagamento processado pela OrioPay",
-    imageAlt: "Mockup do Peeling Caseiro Anti-Idade",
-    guaranteeImageAlt: "Selo de garantia de 7 dias",
+    regularPriceLabel: "Umesto",
+    regularPrice: "2.490 din",
+    offerLabel: "Samo za",
+    offerPrice: "990 din",
+    installments: "Jednokratno plaćanje",
+    economy: "Štedite 60%",
+    urgencyText: "Ponuda važi samo danas",
+    button: "ŽELIM DA OBNOVIM SVOJ KOLAGEN SADA",
+    secureNote: "100% sigurno plaćanje · Obrađuje OrioPay",
+    imageAlt: "Prikaz kursa Kućni Anti-age Piling",
+    guaranteeImageAlt: "Pečat za garanciju od 14 dana",
   },
 
   about: {
-    eyebrow: "QUEM ESTÁ POR TRÁS",
-    title: "A Esteticista dos Famosos",
-    name: "Patrícia Elias",
+    eyebrow: "KO STOJI IZA OVOGA",
+    title: "Estetičar poznatih",
+    name: "Milica Đorđević",
     paragraphs: [
-      "Patrícia Elias é referência nacional em estética facial e cuidado da pele. Desenvolveu protocolos naturais para manchas, melasma, acne e queda capilar que já ajudaram milhares de mulheres a recuperar a autoestima.",
-      "É criadora da Clínica Patrícia Elias e da loja de dermocosméticos da marca. Comanda o maior canal de saúde e beleza no YouTube em português, com 7,68 milhões de inscritos.",
-      "Sua proposta é simples: resultado real, com carinho e ciência — sem depender de tratamentos caros ou produtos importados.",
+      "Milica Đorđević je nacionalni stručnjak u oblasti estetike lica i nege kože. Razvila je prirodne protokole za uklanjanje fleka, melazme, akni i opadanja kose, koji su do sada pomogli hiljadama žena da povrate svoje samopouzdanje.",
+      "Osnivač je sopstvene klinike i brenda dermokozmetike. Vodi najveći YouTube kanal posvećen zdravlju i lepoti u Srbiji, sa stotinama hiljada pratilaca.",
+      "Njena filozofija je jednostavna: pravi rezultati, sa mnogo brige i uz pomoć nauke — bez zavisnosti od bezobrazno skupih procedura ili uvoznih proizvoda.",
     ],
     stats: [
-      { value: "7,68M", label: "Inscritos no YouTube" },
-      { value: "+1.000", label: "Mulheres atendidas" },
-      { value: "Brasil", label: "Referência em pele" },
+      { value: "768K+", label: "Pretplatnika na YouTube-u" },
+      { value: "+1.000", label: "Zadovoljnih klijentkinja" },
+      { value: "Srbija", label: "Autoritet u nezi kože" },
     ],
-    photoAlt: "Patrícia Elias, esteticista referência no Brasil",
+    photoAlt: "Milica Đorđević, vodeći estetski stručnjak u Srbiji",
   },
 
   faq: {
-    eyebrow: "DÚVIDAS FREQUENTES",
-    headline: "Tudo o que você precisa saber antes de garantir.",
+    eyebrow: "ČESTO POSTAVLJANA PITANJA",
+    headline: "Sve što treba da znate pre nego što poručite.",
     items: [
       {
-        q: "O que estou comprando exatamente?",
-        a: "Você está adquirindo o mini-curso digital do Peeling Caseiro Anti-Idade, com acesso à plataforma ES Vídeos. O conteúdo ensina a fórmula, a aplicação correta, o shot anti-idade e o protocolo de segurança.",
+        q: "Šta tačno kupujem?",
+        a: "Kupujete digitalni mini-kurs „Kućni Anti-age Piling“ sa pristupom platformi ES Video. Sadržaj vas uči tačnoj formuli, pravilnom nanošenju, receptu za anti-age šot i protokolu za bezbednost.",
       },
       {
-        q: "O que vem incluso na compra?",
-        a: "Vídeo com a fórmula secreta, guia detalhado em PDF e acesso à plataforma ES Vídeos com cursos e conteúdos complementares.",
+        q: "Šta je sve uključeno u cenu?",
+        a: "Video sa tajnom formulom, detaljan PDF vodič i pristup platformi ES Video sa dodatnim kursevima i materijalima.",
       },
       {
-        q: "Como vou receber o conteúdo?",
-        a: "Após a aprovação do pagamento você recebe por e-mail o link da plataforma com o vídeo e o guia em PDF. Verifique também a caixa de spam. A entrega costuma sair em poucos minutos.",
+        q: "Kako ću dobiti pristup sadržaju?",
+        a: "Odmah nakon uspešne uplate dobićete imejl sa linkom ka platformi na kojoj se nalaze video i PDF vodič. Obavezno proverite i Spam folder. Isporuka obično traje samo par minuta.",
       },
       {
-        q: "Em quanto tempo após a compra eu recebo o material?",
-        a: "A entrega é imediata após a aprovação do pagamento — geralmente em minutos.",
+        q: "Koliko brzo nakon kupovine dobijam pristup?",
+        a: "Isporuka je automatska i trenutna nakon odobrenja uplate — najčešće u roku od minut.",
       },
       {
-        q: "Quem pode fazer o Peeling Caseiro?",
-        a: "Indicado para mulheres e homens a partir dos 35 anos que querem reativar o colágeno e reduzir rugas, manchas e falta de viço. Não é indicado para quem tem alergia à aspirina, pele extremamente sensível ou feridas abertas. Teste de alergia é obrigatório antes da primeira aplicação.",
+        q: "Ko sme da koristi ovaj Kućni Piling?",
+        a: "Pogodan je za žene i muškarce starije od 35 godina koji žele da stimulišu proizvodnju kolagena, smanje bore, fleke i povrate blistavost koži. Ne preporučuje se osobama alergičnim na aspirin, onima sa ekstremno osetljivom kožom ili otvorenim ranama. Alergotest je obavezan pre prvog nanošenja.",
       },
       {
-        q: "Funciona mesmo?",
-        a: "Sim. O princípio ativo (ácido acetilsalicílico) pertence à mesma família dos ácidos usados em clínica para renovação celular: remove a camada de células mortas e estimula colágeno. O resultado é comparável a peelings superficiais a uma fração do custo.",
+        q: "Da li zaista deluje?",
+        a: "Da. Aktivni sastojak (acetilsalicilna kiselina) pripada istoj porodici kiselina koje se koriste u klinikama za obnavljanje ćelija: uklanja sloj mrtvih ćelija i stimuliše kolagen. Rezultat se može uporediti sa površinskim hemijskim pilingom, ali po minimalnoj ceni.",
       },
       {
-        q: "Como são ministradas as aulas e o conteúdo?",
-        a: "Em vídeo-aulas combinadas com textos informativos, em formato simples e direto ao ponto.",
+        q: "Kako su koncipirane lekcije?",
+        a: "Preko video lekcija kombinovanih sa informativnim tekstovima, u izuzetno jednostavnom i direktnom formatu.",
       },
       {
-        q: "Há garantia de satisfação?",
-        a: "Sim. Você tem 7 dias para testar. Se não ficar satisfeita, basta entrar em contato com o suporte e devolvemos 100% do valor, sem perguntas.",
+        q: "Da li postoji garancija na zadovoljstvo?",
+        a: "Da. Imate 14 dana da testirate metodu. Ako ne budete zadovoljni, samo kontaktirajte naš tim za podršku i vratićemo vam 100% uplaćenog novca, bez ikakvih pitanja.",
       },
     ],
   },
 
   closing: {
-    eyebrow: "POR POUCO TEMPO",
-    headline: "Sua pele pode estar diferente em 28 dias.",
-    body: "A decisão é simples: continuar gastando com cremes que não funcionam, ou investir uma única vez em um método natural, prático e com garantia incondicional.",
-    cta: "QUERO COMEÇAR AGORA",
-    timerNote: "Oferta termina em",
-    timerLabels: { days: "Dias", hours: "Horas", minutes: "Minutos", seconds: "Segundos" },
+    eyebrow: "ZA OGRANIČENO VREME",
+    headline: "Vaša koža može izgledati drastično drugačije za 28 dana.",
+    body: "Izbor je lak: nastavite da bacate pare na kreme koje ne deluju, ili jednom investirajte u prirodan, praktičan metod sa bezuslovnom garancijom.",
+    cta: "ŽELIM DA POČNEM SADA",
+    timerNote: "Ponuda ističe za",
+    timerLabels: { days: "Dana", hours: "Sati", minutes: "Minuta", seconds: "Sekundi" },
   },
 
   footer: {
-    brand: "Patrícia Elias",
-    tagline: "Beleza com ciência e carinho.",
-    rights: "Todos os direitos reservados.",
+    brand: "Milica Đorđević",
+    tagline: "Lepota stvorena uz nauku i pažnju.",
+    rights: "Sva prava zadržana.",
     legalLinks: [
-      { label: "Política de Privacidade", href: "#" },
-      { label: "Termos de Uso", href: "#" },
+      { label: "Politika privatnosti", href: "#" },
+      { label: "Uslovi korišćenja", href: "#" },
     ],
     disclaimer:
-      "Este site não é afiliado a Facebook ou Meta. Resultados podem variar de acordo com cada organismo.",
+      "Ovaj sajt nije povezan sa mrežom Facebook niti sa kompanijom Meta. Rezultati mogu varirati od osobe do osobe u zavisnosti od organizma.",
   },
 
   pixel: {
@@ -330,16 +356,16 @@ export const copy = {
   },
 
   a11y: {
-    skipToContent: "Pular para o conteúdo",
-    faqExpand: "Expandir resposta",
-    faqCollapse: "Recolher resposta",
-    carouselPrev: "Imagem anterior",
-    carouselNext: "Próxima imagem",
+    skipToContent: "Pređi na sadržaj",
+    faqExpand: "Otvori odgovor",
+    faqCollapse: "Zatvori odgovor",
+    carouselPrev: "Prethodna slika",
+    carouselNext: "Sledeća slika",
   },
 
   metadata: {
-    title: "Peeling Caseiro Anti-Idade | Patrícia Elias",
+    title: "Kućni Anti-age Piling | Milica Đorđević",
     description:
-      "Aprenda o peeling caseiro com resultado profissional. Pele renovada, firme e iluminada em até 28 dias. Garantia de 7 dias.",
+      "Saznajte kako da napravite kućni piling sa profesionalnim rezultatima. Obnovljena, zategnuta i blistava koža za 28 dana. Garancija 14 dana.",
   },
 };
